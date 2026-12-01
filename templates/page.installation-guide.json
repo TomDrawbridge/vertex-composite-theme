@@ -183,15 +183,15 @@
         "bar_pedestal": "Pedestal",
         "result_label": "Pedestal height needed",
         "min_pedestal": 20,
-        "note_ok": "Choose pedestals that adjust to around this height. Vertex pedestal sizes listed so far: 38 to 65 mm, 60 to 87 mm and 83 to 133 mm [CONFIRM].",
-        "note_low": "Very low. The smallest Vertex pedestal listed so far starts at 38 mm [CONFIRM], so check your pedestals or use a slimmer joist.",
+        "note_ok": "Choose pedestals that adjust to around this height. Vertex pedestals come in three sizes: 38 to 65 mm, 60 to 87 mm and 83 to 133 mm.",
+        "note_low": "Very low. The smallest Vertex pedestal starts at 38 mm, so check your pedestals or use a slimmer joist.",
         "note_none": "There isn’t enough height. The board and joist alone are deeper than the space you have.",
         "too_low": "Too low",
         "count_label": "Pedestals, as a first guide",
-        "per_m2_min": 6,
-        "per_m2_max": 7,
-        "count_format": "About {min} to {max}",
-        "count_note": "Based on around 6 to 7 per m² [CONFIRM FOR THE VERTEX SYSTEM]. The real number depends on your joists, pedestal grid, deck height and loading.",
+        "per_m2_min": 3,
+        "per_m2_max": 3,
+        "count_format": "About {max}",
+        "count_note": "Based on around 3 per m², from the Twin Deck data sheet. The real number depends on your joists, pedestal grid, deck height and loading.",
         "footnote": "Example only. Allow for clips, brackets and any other parts in your system, and for any fall you need for drainage."
       }
     },
@@ -231,7 +231,7 @@
             "label": "Set out",
             "title": "Set out the pedestals",
             "points": "Mark the joist positions on the base.\nPlace a pedestal under each joist, at the spacing given on the Vertex data sheet.\nAdd extra supports at joist ends, frame junctions and wherever board ends meet.\nAdjust the pedestal heads to your planned height.",
-            "table": "Distance between joists | [CONFIRM: Vertex joist centres]\nMaximum gap between pedestals | [CONFIRM: by joist size]",
+            "table": "Distance between joists | 400 mm\nMaximum gap between pedestals | [CONFIRM: by joist size]",
             "note": "Spacings vary a lot between systems, so always use the figures for the boards and joists you’re fitting."
           }
         },
@@ -269,7 +269,7 @@
             "position": "center",
             "label": "Boards",
             "title": "Fit the boards",
-            "points": "Fit SSL starter clips along the starting edge.\nLay the first board straight and fix it in place.\nFit the rest of the boards with the hidden clips or approved screws.\nLeave the expansion gaps given on the data sheet at board ends and edges. [CONFIRM: gap sizes]\nWhere board ends meet, use doubled joists or a separate support for each end.\nDon’t let boards overhang the frame by more than [CONFIRM: maximum overhang].",
+            "points": "Fit the starter fasteners from the fixing kit along the starting edge.\nLay the first board straight and fix it in place.\nFit the rest of the boards with the hidden clips and screws from the fixing kit.\nLeave the expansion gaps given on the data sheet at board ends and edges. 5 mm where board ends meet, and at least 10 mm to walls\nWhere board ends meet, use doubled joists or a separate support for each end.\nDon’t let boards overhang the frame by more than [CONFIRM: maximum overhang].",
             "part_1_label": "SSL starter",
             "part_1_link": "shopify://products/ssl-starter",
             "part_2_label": "MC03 fasteners",
@@ -389,18 +389,11 @@
     "downloads": {
       "type": "vx-install-downloads",
       "blocks": {
-        "file_1": {
-          "type": "file",
-          "settings": {
-            "title": "Installation guide: decking on pedestals",
-            "sub": "PDF · [SIZE]"
-          }
-        },
         "file_2": {
           "type": "file",
           "settings": {
             "title": "Technical data sheet: Twin Deck",
-            "sub": "PDF · [SIZE]",
+            "sub": "PDF · 2.8 MB · specifications, test results and installation steps",
             "product": "twin-deck"
           }
         },
@@ -414,7 +407,6 @@
         }
       },
       "block_order": [
-        "file_1",
         "file_2",
         "file_3"
       ],

@@ -62,7 +62,7 @@
         "usp_1": "Four deck colours, two reversible boards",
         "usp_2": "10-year fade warranty (terms apply)",
         "usp_3": "Boards, trims and cladding in 4 m lengths",
-        "usp_4": "[DELIVERY SUMMARY]"
+        "usp_4": "Usually delivered within 5 working days"
       }
     },
     "grid": {
@@ -168,7 +168,7 @@
       ],
       "settings": {
         "text": "Composite boards come in two broad types, often called Generation 1 and Generation 2. Here’s how they differ, so you can compare like with like.",
-        "col2_note": "[CONFIRM: Twin Deck is Gen 2]",
+        "col2_note": "Twin Deck is a fully capped (Gen 2) board",
         "footnote": "Performance varies by manufacturer and board design. Always check the specification for the boards you’re buying.",
         "card1_title": "Which is right for you?",
         "card1_text": "Uncapped boards can suit projects where upfront cost matters most. Capped boards are worth a look if you want better surface protection, a richer finish and less upkeep.",
@@ -183,21 +183,21 @@
           "type": "faq",
           "settings": {
             "q": "How many boards do I need?",
-            "a": "<p>Every Twin Deck board is 4 m long and 140 mm wide. Use our <a href=\"/#guides\">deck planner</a> for your area and edge length, and allow extra for gaps, cuts and waste. [CONFIRM: recommended gap between boards]</p>"
+            "a": "<p>Every Twin Deck board is 4 m long and 140 mm wide. With a 5 mm gap between boards, you need about 6.9 m of board for each m² of deck. Use our <a href=\"/#guides\">deck planner</a> for your area and edge length, and allow extra for cuts and waste.</p>"
           }
         },
         "faq_2": {
           "type": "faq",
           "settings": {
             "q": "Which side of the board do I lay facing up?",
-            "a": "<p>Either. Each Twin Deck board has a different colour on each face, so you choose the look when you lay it. [CONFIRM: both faces carry the same finish and warranty]</p>"
+            "a": "<p>Either. Twin Deck is capped on all sides, with a different colour on each face, so you choose the look when you lay it.</p>"
           }
         },
         "faq_3": {
           "type": "faq",
           "settings": {
             "q": "What fixings do I need?",
-            "a": "<p>Our SSL starters and MC03 fasteners come in boxes of 100. [ANSWER: how many per m² and spacing]</p>"
+            "a": "<p>Our decking fixing kit has 10 starter fasteners, 300 hidden clips and 300 screws. As a guide, the Twin Deck data sheet allows about 25 clips and 25 screws for each m² of deck, with joists at 400 mm centres.</p>"
           }
         },
         "faq_4": {
@@ -211,7 +211,7 @@
           "type": "faq",
           "settings": {
             "q": "How many pedestals will I need?",
-            "a": "<p>As a first guide, allow around 6 to 7 per m² [CONFIRM FOR THE VERTEX SYSTEM]. The real number depends on your joists, pedestal grid, deck height and loading.</p>"
+            "a": "<p>As a first guide, the Twin Deck data sheet allows around 3 pedestals per m². The real number depends on your joists, pedestal grid, deck height and loading.</p>"
           }
         },
         "faq_6": {
@@ -232,14 +232,7 @@
           "type": "faq",
           "settings": {
             "q": "How is decking delivered?",
-            "a": "<p>[ANSWER: delivery method, lead times and areas covered]</p>"
-          }
-        },
-        "faq_9": {
-          "type": "faq",
-          "settings": {
-            "q": "Do you offer trade pricing?",
-            "a": "<p>[ANSWER: trade account terms]</p>"
+            "a": "<p>We deliver to England, Wales and Scotland, usually within 5 working days. Charges depend on how far you are from our Birmingham base, and delivery is free over a set order value for each distance band. See our <a href=\"/pages/delivery\">delivery information</a>.</p>"
           }
         }
       },
@@ -251,11 +244,10 @@
         "faq_5",
         "faq_6",
         "faq_7",
-        "faq_8",
-        "faq_9"
+        "faq_8"
       ],
       "settings": {
-        "text": "<p>Composite boards are made to look like timber while cutting out most of the upkeep that comes with it: no yearly sanding, staining or sealing.</p><p>Twin Deck is a reversible board with a different colour on each face: Eclipse with Storm, or Chestnut with Silver Oak. Every board is 4 m long, with S-MF07 L-corner trims in the same colours to finish the edges. Fix it with SSL starters and MC03 fasteners [CONFIRM FIXING METHOD].</p><p>Not sure which colour suits your space? Order samples and see them against your brickwork and planting first.</p>",
+        "text": "<p>Composite boards are made to look like timber while cutting out most of the upkeep that comes with it: no yearly sanding, staining or sealing.</p><p>Twin Deck is a reversible board with a different colour on each face: Eclipse with Storm, or Chestnut with Silver Oak. Every board is 4 m long, with S-MF07 L-corner trims in the same colours to finish the edges. Fix it with hidden clips and screws from our decking fixing kit.</p><p>Not sure which colour suits your space? Sample packs are coming soon, so you can see them against your brickwork and planting first.</p>",
         "link1_label": "Plan your deck",
         "link1": "/#guides",
         "link2_label": "Read the installation guide",

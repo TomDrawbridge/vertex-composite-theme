@@ -49,7 +49,7 @@
         "autoplay": true,
         "seconds": 7,
         "overlay": 80,
-        "cta2": "Order free samples",
+        "cta2": "Request samples",
         "cta2_link": "shopify://pages/samples"
       }
     },
@@ -111,8 +111,8 @@
           "settings": {
             "image": "shopify://shop_images/vertex-twin-deck-chestnut.webp",
             "eyebrow": "Not sure yet?",
-            "title": "Order samples and see them in your own light",
-            "cta": "Order samples",
+            "title": "See the colours in your own light",
+            "cta": "Request samples",
             "link": "shopify://pages/samples"
           }
         }

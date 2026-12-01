@@ -25,7 +25,7 @@
           "type": "row",
           "settings": {
             "label": "Telephone",
-            "value": "[TELEPHONE]"
+            "value": "01384 226045"
           }
         },
         "r3": {
@@ -41,18 +41,26 @@
             "label": "Company no.",
             "value": "17264888"
           }
+        },
+        "r2b": {
+          "type": "row",
+          "settings": {
+            "label": "Mobile",
+            "value": "07961 549157"
+          }
         }
       },
       "block_order": [
         "r1",
         "r2",
+        "r2b",
         "r3",
         "r4"
       ],
       "settings": {
         "address": "<p>[REGISTERED COMPANY NAME] is registered in England and Wales. Registered office: Unit 2 Mill Pool, Nash Lane, Belbroughton, Stourbridge, England, DY9 9AF.</p>",
         "card_text": "Send us your measurements and photos of the base, and we’ll help you work out what you need.",
-        "card_button": "Order samples",
+        "card_button": "Request samples",
         "card_link": "shopify://pages/samples"
       }
     },

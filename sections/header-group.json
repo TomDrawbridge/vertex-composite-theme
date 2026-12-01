@@ -5,9 +5,9 @@
     "vx_header": {
       "type": "vx-header",
       "settings": {
-        "announcement": "[DELIVERY OR SAMPLE OFFER MESSAGE]",
+        "announcement": "Delivery across England, Wales and Scotland, usually within 5 working days",
         "menu": "main-menu",
-        "button_label": "Order samples",
+        "button_label": "Request samples",
         "button_link": "shopify://pages/samples",
         "overlay_home": true
       }

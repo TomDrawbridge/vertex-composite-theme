@@ -180,7 +180,7 @@
       </div>
     {%- endform -%}
     {%- if section.settings.show_sample -%}
-      <a href="{{ section.settings.sample_link }}" style="min-height: 56px; border: 1px solid #1d1c1c; color: #1d1c1c; text-decoration: none; font-weight: 600; font-size: 16px; display: flex; align-items: center; justify-content: center; margin-top: -14px;">Order a sample · <span data-vx-variant-name style="margin-left: 4px;">{{ current.option1 }}</span></a>
+      <a href="{{ section.settings.sample_link }}" style="min-height: 56px; border: 1px solid #1d1c1c; color: #1d1c1c; text-decoration: none; font-weight: 600; font-size: 16px; display: flex; align-items: center; justify-content: center; margin-top: -14px;">Request a sample · <span data-vx-variant-name style="margin-left: 4px;">{{ current.option1 }}</span></a>
     {%- endif -%}
 
     <div style="display: flex; flex-direction: column; border-top: 1px solid #e2ddd5;">
@@ -204,9 +204,9 @@
     { "type": "text", "id": "kicker", "label": "Kicker", "info": "Leave blank to use the product type." },
     { "type": "checkbox", "id": "reversible", "label": "Reversible board (show face flip)", "default": false },
     { "type": "url", "id": "compare_link", "label": "Compare colours link" },
-    { "type": "checkbox", "id": "show_sample", "label": "Show Order a sample", "default": true },
+    { "type": "checkbox", "id": "show_sample", "label": "Show Request a sample", "default": true },
     { "type": "url", "id": "sample_link", "label": "Sample link" },
-    { "type": "text", "id": "delivery", "label": "Delivery line", "default": "[DELIVERY METHOD AND LEAD TIME]" },
+    { "type": "text", "id": "delivery", "label": "Delivery line", "default": "Usually delivered within 5 working days to England, Wales and Scotland. Free delivery over a set order value for your area." },
     { "type": "url", "id": "warranty_link", "label": "Warranty link" },
     { "type": "text", "id": "email", "label": "Questions email", "default": "sales@vertexcomposite.co.uk" }
   ]

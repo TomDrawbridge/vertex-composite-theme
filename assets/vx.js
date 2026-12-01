@@ -120,7 +120,7 @@
       deck.style.borderColor = state.c2;
       deck.style.background = 'repeating-linear-gradient(' + (state.dir === 'length' ? '180deg' : '90deg') + ', ' +
         state.c1 + ' 0, ' + state.c1 + ' 13px, ' + state.c2 + ' 13px, ' + state.c2 + ' 15px)';
-      var ped = H - 25 - 50, edge = 2 * (L + W);
+      var ped = H - 22 - 50, edge = 2 * (L + W);
       out('len', L.toFixed(1) + ' m');
       out('wid', W.toFixed(1) + ' m');
       out('ht', H + ' mm');
@@ -129,7 +129,8 @@
       out('edge', edge.toFixed(1) + ' m');
       out('trims', Math.ceil(edge / trimLen) + ' × ' + trimLen + ' m');
       out('ped', ped >= 20 ? ped + ' mm' : 'Too low');
-      out('peds', Math.ceil(L * W * 6) + ' to ' + Math.ceil(L * W * 7));
+      out('peds', 'About ' + Math.ceil(L * W * 3));
+      out('boards', 'About ' + Math.ceil(L * W * 6.9 / 4));
     }
     Object.keys(inputs).forEach(function (k) { inputs[k].addEventListener('input', render); });
     root.querySelectorAll('[data-vx-chip]').forEach(function (chip, i, all) {
