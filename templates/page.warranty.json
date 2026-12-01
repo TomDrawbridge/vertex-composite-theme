@@ -109,7 +109,7 @@
         "kicker": "Required photos",
         "title": "The photos you’ll need",
         "text": "We can’t register a warranty without them. Take them as you go: once the boards are down, nobody can see the frame underneath.",
-        "note": "Email your photos to <strong>[WARRANTY EMAIL]</strong> with your name, order number and installation address."
+        "note": "Email your photos to <strong>sales@vertexcomposite.co.uk</strong> with your name, order number and installation address."
       }
     },
     "register": {
@@ -183,14 +183,14 @@
         "colours": "Eclipse / Storm (Twin Deck)\nChestnut / Silver Oak (Twin Deck)\nEclipse\nStorm\nChestnut\nSilver Oak\nDark grey\nBlack\nSilver",
         "batch_hint": "[WHERE THE BATCH REFERENCE IS PRINTED]",
         "add_row": "Add another product",
-        "photos_notice": "Photos can’t be added to this form yet. After you send it, email all three sets of photos to <strong>[WARRANTY EMAIL]</strong>, quoting your order number. We can’t complete your registration without them.",
+        "photos_notice": "Photos can’t be added to this form yet. After you send it, email all three sets of photos to <strong>sales@vertexcomposite.co.uk</strong>, quoting your order number. We can’t complete your registration without them.",
         "zone_1_title": "During installation",
         "zone_1_hint": "Subframe, joist spacing, supports, fixings and boards being fitted.",
         "zone_2_title": "Supporting structure",
         "zone_2_hint": "The frame and pedestals, taken before the boards go on.",
         "zone_3_title": "After installation",
         "zone_3_hint": "The whole finished area, plus close-ups of boards and trims.",
-        "photos_confirm": "I’ll email all three sets of photos to [WARRANTY EMAIL], quoting my order number.",
+        "photos_confirm": "I’ll email all three sets of photos to sales@vertexcomposite.co.uk, quoting my order number.",
         "summary_photos": "By email, quoting the order number",
         "ack": "I confirm the details above are correct. I understand that photos taken during and after installation are part of the warranty registration.",
         "send": "Send registration",
@@ -204,7 +204,7 @@
         "paper_title": "Prefer a paper form?",
         "paper_text": "Download the registration form, fill it in and email it back with your photos.",
         "paper_label": "Download the form (PDF)",
-        "help": "Stuck? Call [WARRANTY TELEPHONE] or email <a href=\"mailto:sales@vertexcomposite.co.uk\">sales@vertexcomposite.co.uk</a>",
+        "help": "Stuck? Call 01384 226045 or email <a href=\"mailto:sales@vertexcomposite.co.uk\">sales@vertexcomposite.co.uk</a>",
         "photos_intro": ""
       }
     },
@@ -229,7 +229,7 @@
           "type": "row",
           "settings": {
             "label": "Contact",
-            "value": "[CONTACT NAME]",
+            "value": "Vertex customer team",
             "link": ""
           }
         },
@@ -237,7 +237,7 @@
           "type": "row",
           "settings": {
             "label": "Telephone",
-            "value": "[WARRANTY TELEPHONE]",
+            "value": "01384 226045",
             "link": ""
           }
         },
@@ -245,7 +245,7 @@
           "type": "row",
           "settings": {
             "label": "Email",
-            "value": "[WARRANTY EMAIL]",
+            "value": "sales@vertexcomposite.co.uk",
             "link": ""
           }
         },

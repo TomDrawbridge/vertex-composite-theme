@@ -234,3 +234,9 @@
 @media (max-width: 760px) { .vx-cart-summary { padding-top: 0 !important; } .vx-cart-line { padding: 20px !important; gap: 16px !important; } .vx-cart-line > a { width: 88px !important; } }
 .vx-page-hero input::placeholder { color: rgba(255,255,255,0.7); }
 @media (max-width: 640px) { .vx-form > div { padding: 28px 22px !important; } }
+
+/* Tables in page text (delivery zones and similar) */
+.vx-prose table { width: 100%; border-collapse: collapse; font-size: 15px; line-height: 1.45; display: block; overflow-x: auto; }
+.vx-prose th, .vx-prose td { text-align: left; padding: 12px 14px; border-bottom: 1px solid #e2ddd5; vertical-align: top; }
+.vx-prose th { background: #f6f4f1; color: #1d1c1c; font-weight: 600; font-size: 13px; letter-spacing: 0.04em; text-transform: uppercase; }
+.vx-prose td { color: #3d3a37; font-variant-numeric: tabular-nums; }
