@@ -181,7 +181,7 @@
         "types_legend": "Product type (tick all that apply)",
         "types": "Composite decking\nComposite cladding\nFencing\nFascia and trims\nAccessories",
         "colours": "Eclipse / Storm (Twin Deck)\nChestnut / Silver Oak (Twin Deck)\nEclipse\nStorm\nChestnut\nSilver Oak\nDark grey\nBlack\nSilver",
-        "batch_hint": "[WHERE THE BATCH REFERENCE IS PRINTED]",
+        "batch_hint": "You’ll find it on the packaging.",
         "add_row": "Add another product",
         "photos_notice": "Photos can’t be added to this form yet. After you send it, email all three sets of photos to <strong>sales@vertexcomposite.co.uk</strong>, quoting your order number. We can’t complete your registration without them.",
         "zone_1_title": "During installation",
@@ -310,7 +310,7 @@
           "type": "faq",
           "settings": {
             "q": "Where do I find the batch reference?",
-            "a": "<p>[ANSWER: where the batch or product reference is printed on boards or packaging]</p>"
+            "a": "<p>It’s printed on the packaging. Keep a photo of the label, or the packaging itself, until you’ve registered your warranty.</p>"
           }
         },
         "faq_6": {
