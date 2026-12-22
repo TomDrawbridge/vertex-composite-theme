@@ -34,7 +34,7 @@
             "label": "Cladding",
             "kicker": "Flush & slatted profiles",
             "title": "Give your home a sharper outline.",
-            "text": "Flush and slatted cladding in Storm, in 4 m lengths. From £18.99 a board.",
+            "text": "Flush and slatted cladding in Storm, in 4 m lengths. From £22.99 a board.",
             "cta": "Shop cladding",
             "cta_link": "shopify://collections/cladding"
           }
@@ -70,7 +70,7 @@
           "type": "photo",
           "settings": {
             "image": "shopify://shop_images/vertex-slatted-cladding-garden-office.jpg",
-            "eyebrow": "Flush & slatted · from £18.99",
+            "eyebrow": "Flush & slatted · from £22.99",
             "title": "Cladding",
             "cta": "Shop cladding",
             "link": "shopify://collections/cladding"
@@ -102,7 +102,7 @@
             "placeholder": "[Fixings photo to come]",
             "eyebrow": "Fixings",
             "title": "Fixings",
-            "text": "SSL starters and MC03 fasteners · £16.99 a box",
+            "text": "Hidden clips, starters and screws to fix your boards",
             "link": "shopify://collections/fixings"
           }
         },
@@ -213,7 +213,7 @@
           "type": "step",
           "settings": {
             "title": "Starters and fasteners",
-            "text": "SSL starters and MC03 fasteners in boxes of 100. £16.99 a box."
+            "text": "Hidden clips and screws hold each board and set the 5 mm gap between them."
           }
         },
         "step_3": {
