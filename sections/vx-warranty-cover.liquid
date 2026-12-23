@@ -3,8 +3,8 @@
   Ported from design/pages/Warranty-B.dc.html. Lists are one item per line.
 {%- endcomment -%}
 {%- liquid
-  assign covered = section.settings.covered | newline_to_br | split: '<br />'
-  assign not_covered = section.settings.not_covered | newline_to_br | split: '<br />'
+  assign covered = section.settings.covered | newline_to_br | strip_newlines | split: '<br />'
+  assign not_covered = section.settings.not_covered | newline_to_br | strip_newlines | split: '<br />'
 -%}
 <section class="vx vx-warranty" id="cover" style="background: #fff;">
   <div class="vx-wrap vx-pad-lg" style="max-width: 1360px; margin: 0 auto; padding: 120px 40px;">

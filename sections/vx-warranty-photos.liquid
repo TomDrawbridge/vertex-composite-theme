@@ -15,7 +15,7 @@
     </div>
     <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(300px, 100%), 1fr)); gap: 16px;">
       {%- for block in section.blocks -%}
-        {%- assign items = block.settings.items | newline_to_br | split: '<br />' -%}
+        {%- assign items = block.settings.items | newline_to_br | strip_newlines | split: '<br />' -%}
         <div {{ block.shopify_attributes }} style="background: #1f1e1e; border: 1px solid #333131; padding: 32px; display: flex; flex-direction: column; gap: 22px;">
           <div style="display: flex; justify-content: space-between; align-items: center; gap: 12px;">
             {%- if block.settings.when != blank -%}<span style="font-size: 13px; font-weight: 600; letter-spacing: 0.12em; text-transform: uppercase; color: #161616; background: #b6855f; padding: 7px 10px;">{{ block.settings.when }}</span>{%- endif -%}

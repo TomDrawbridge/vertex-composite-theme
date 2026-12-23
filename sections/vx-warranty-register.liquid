@@ -15,9 +15,9 @@
   assign hint = 'font-size: 13px; color: #6b655e;'
   assign err = 'font-size: 13px; font-weight: 600; color: #a3542b;'
   assign hex = 'clip-path: polygon(25% 0, 75% 0, 100% 50%, 75% 100%, 25% 100%, 0 50%);'
-  assign types = s.types | newline_to_br | split: '<br />'
-  assign colours = s.colours | newline_to_br | split: '<br />'
-  assign need = s.need_items | newline_to_br | split: '<br />'
+  assign types = s.types | newline_to_br | strip_newlines | split: '<br />'
+  assign colours = s.colours | newline_to_br | strip_newlines | split: '<br />'
+  assign need = s.need_items | newline_to_br | strip_newlines | split: '<br />'
   assign coll = s.collection | default: collections.all
   assign thanks_title = s.thanks_title | replace: ', {name}', '' | replace: '{name}', ''
   assign thanks_text = s.thanks_text | replace: ' to {email}', '' | replace: '{email}', ''
